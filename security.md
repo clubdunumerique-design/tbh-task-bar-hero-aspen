@@ -192,6 +192,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*TBH: Task Bar Hero · Updated 2026-12-31 · Shared under the MIT License*
+*TBH: Task Bar Hero · Updated 2027-01-01 · Shared under the MIT License*
 
-<!-- updated 2026-12-31 -->
+<!-- updated 2027-01-01 -->
